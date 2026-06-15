@@ -32,7 +32,7 @@ Grundlage ist das **doppelte Poisson-Modell** für Torerwartungen.
 
 ```
 BASE = 1.35   # Ø Tore pro Team pro Spiel (international)
-SCALE = 600   # Elo-Skalierungsfaktor
+SCALE = 400   # Elo-Skalierungsfaktor
 
 elo_diff = elo_A - elo_B
 lambda_A = max(0.25, BASE + elo_diff / SCALE)

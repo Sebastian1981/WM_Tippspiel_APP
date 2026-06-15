@@ -51,7 +51,7 @@ Goal expectations are derived from Elo ratings:
 
 ```
 BASE  = 1.35   # average international goals per team per game
-SCALE = 600    # Elo scaling factor
+SCALE = 400    # Elo scaling factor
 
 lambda_A = max(0.25,  BASE + (elo_A - elo_B) / SCALE)
 lambda_B = max(0.25,  BASE - (elo_A - elo_B) / SCALE)

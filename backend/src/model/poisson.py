@@ -7,7 +7,7 @@ from scipy.stats import poisson
 
 # Modellparameter
 BASE_GOALS = 1.35   # Ø Tore pro Team pro internationalem Spiel
-ELO_SCALE = 600     # Elo-Differenz-Skalierung für Torerwartung
+ELO_SCALE = 400     # Elo-Differenz-Skalierung für Torerwartung
 MAX_GOALS = 7       # Maximale Tore pro Team für Verteilung
 
 
