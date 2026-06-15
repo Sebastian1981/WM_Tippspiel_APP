@@ -1,9 +1,20 @@
+<<<<<<< HEAD
 # ── Python ───────────────────────────────────────────────────────────────────
+=======
+# Python
+>>>>>>> 5ce7821ec4a99b4899c0e948b6486a1b1bb8e573
 __pycache__/
 *.py[cod]
 *.pyo
 *.pyd
+<<<<<<< HEAD
 *.pdb
+=======
+.Python
+*.egg-info/
+dist/
+build/
+>>>>>>> 5ce7821ec4a99b4899c0e948b6486a1b1bb8e573
 
 # Virtual environments
 .venv/
@@ -11,17 +22,21 @@ venv/
 env/
 ENV/
 
+<<<<<<< HEAD
 # Distribution / packaging
 *.egg-info/
 dist/
 build/
 *.egg
 
+=======
+>>>>>>> 5ce7821ec4a99b4899c0e948b6486a1b1bb8e573
 # pytest / coverage
 .pytest_cache/
 .coverage
 htmlcov/
 
+<<<<<<< HEAD
 # mypy
 .mypy_cache/
 
@@ -40,10 +55,18 @@ yarn-debug.log*
 *.bin
 
 # ── Environment & Secrets ────────────────────────────────────────────────────
+=======
+# mypy / pyright
+.mypy_cache/
+.pyright/
+
+# Environment variables
+>>>>>>> 5ce7821ec4a99b4899c0e948b6486a1b1bb8e573
 .env
 .env.local
 .env.*.local
 
+<<<<<<< HEAD
 # ── OS ───────────────────────────────────────────────────────────────────────
 .DS_Store
 Thumbs.db
@@ -52,3 +75,22 @@ Thumbs.db
 .vscode/*
 !.vscode/extensions.json
 .idea/
+=======
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+
+# Logs
+*.log
+npm-debug.log*
+>>>>>>> 5ce7821ec4a99b4899c0e948b6486a1b1bb8e573
