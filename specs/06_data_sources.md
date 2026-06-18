@@ -82,6 +82,89 @@ Die App soll Online-Daten verwenden können, aber auch mit Cache oder Mockdaten 
 | 18.06.2026 01:00 | Ghana | Panama | L |
 | 18.06.2026 04:00 | Usbekistan | Kolumbien | K |
 
+### Spielplan Spieltag 4
+
+| Datum | Team A | Team B | Gruppe |
+|---|---|---|---|
+| 18.06.2026 18:00 | Tschechien | Südafrika | A |
+| 18.06.2026 21:00 | Schweiz | Bosnien | B |
+| 19.06.2026 00:00 | Kanada | Katar | B |
+| 19.06.2026 03:00 | Mexiko | Südkorea | A |
+| 19.06.2026 21:00 | USA | Australien | D |
+| 20.06.2026 00:00 | Schottland | Marokko | C |
+| 20.06.2026 02:30 | Brasilien | Haiti | C |
+| 20.06.2026 05:00 | Türkei | Paraguay | D |
+
+### Spielplan Spieltag 5
+
+| Datum | Team A | Team B | Gruppe |
+|---|---|---|---|
+| 20.06.2026 19:00 | Niederlande | Schweden | F |
+| 20.06.2026 22:00 | Deutschland | Elfenbeinküste | E |
+| 21.06.2026 02:00 | Ecuador | Curaçao | E |
+| 21.06.2026 06:00 | Tunesien | Japan | F |
+| 21.06.2026 18:00 | Spanien | Saudi-Arabien | H |
+| 21.06.2026 21:00 | Belgien | Iran | G |
+| 22.06.2026 00:00 | Uruguay | Kap Verde | H |
+| 22.06.2026 03:00 | Neuseeland | Ägypten | G |
+
+### Spielplan Spieltag 6
+
+| Datum | Team A | Team B | Gruppe |
+|---|---|---|---|
+| 22.06.2026 19:00 | Argentinien | Österreich | J |
+| 22.06.2026 23:00 | Frankreich | Irak | I |
+| 23.06.2026 02:00 | Norwegen | Senegal | I |
+| 23.06.2026 05:00 | Jordanien | Algerien | J |
+| 23.06.2026 19:00 | Portugal | Usbekistan | K |
+| 23.06.2026 22:00 | England | Ghana | L |
+| 24.06.2026 01:00 | Panama | Kroatien | L |
+| 24.06.2026 04:00 | Kolumbien | DR Kongo | K |
+
+### Spielplan Spieltag 7 *(3. Gruppenspieltag – Gruppen A, B, C)*
+
+| Datum | Team A | Team B | Gruppe |
+|---|---|---|---|
+| 24.06.2026 21:00 | Bosnien | Katar | B |
+| 24.06.2026 21:00 | Schweiz | Kanada | B |
+| 25.06.2026 00:00 | Marokko | Haiti | C |
+| 25.06.2026 00:00 | Schottland | Brasilien | C |
+| 25.06.2026 03:00 | Südafrika | Südkorea | A |
+| 25.06.2026 03:00 | Tschechien | Mexiko | A |
+
+### Spielplan Spieltag 8 *(3. Gruppenspieltag – Gruppen D, E, F)*
+
+| Datum | Team A | Team B | Gruppe |
+|---|---|---|---|
+| 25.06.2026 22:00 | Curaçao | Elfenbeinküste | E |
+| 25.06.2026 22:00 | Ecuador | Deutschland | E |
+| 26.06.2026 01:00 | Japan | Schweden | F |
+| 26.06.2026 01:00 | Tunesien | Niederlande | F |
+| 26.06.2026 04:00 | Paraguay | Australien | D |
+| 26.06.2026 04:00 | Türkei | USA | D |
+
+### Spielplan Spieltag 9 *(3. Gruppenspieltag – Gruppen G, H, I)*
+
+| Datum | Team A | Team B | Gruppe |
+|---|---|---|---|
+| 26.06.2026 21:00 | Norwegen | Frankreich | I |
+| 26.06.2026 21:00 | Senegal | Irak | I |
+| 27.06.2026 02:00 | Uruguay | Spanien | H |
+| 27.06.2026 02:00 | Kap Verde | Saudi-Arabien | H |
+| 27.06.2026 05:00 | Neuseeland | Belgien | G |
+| 27.06.2026 05:00 | Ägypten | Iran | G |
+
+### Spielplan Spieltag 10 *(3. Gruppenspieltag – Gruppen J, K, L)*
+
+| Datum | Team A | Team B | Gruppe |
+|---|---|---|---|
+| 27.06.2026 23:00 | Kroatien | Ghana | L |
+| 27.06.2026 23:00 | Panama | England | L |
+| 28.06.2026 01:30 | DR Kongo | Usbekistan | K |
+| 28.06.2026 01:30 | Kolumbien | Portugal | K |
+| 28.06.2026 04:00 | Algerien | Österreich | J |
+| 28.06.2026 04:00 | Jordanien | Argentinien | J |
+
 ---
 
 ## Datenquellen-Typen
