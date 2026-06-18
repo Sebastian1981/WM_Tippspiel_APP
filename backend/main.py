@@ -171,8 +171,8 @@ def special_questions(simulations: int = 30000):
 
 @app.get("/api/matchday/{day}")
 def matchday_tips(day: int):
-    if day not in (1, 2, 3):
-        raise HTTPException(status_code=400, detail="Spieltag muss 1, 2 oder 3 sein.")
+    if day < 1 or day > 10:
+        raise HTTPException(status_code=400, detail="Spieltag muss zwischen 1 und 10 sein.")
 
     schedule = load_schedule()
     key = f"matchday_{day}"

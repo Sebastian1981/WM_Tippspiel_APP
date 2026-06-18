@@ -27,7 +27,7 @@ export default function MatchdayTips() {
     <div className="card">
       <h2>📅 Spieltag-Tipps</h2>
       <div className="tab-row">
-        {[1, 2, 3].map(d => (
+        {[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(d => (
           <button key={d} className={day === d ? 'active' : ''} onClick={() => setDay(d)}>
             Spieltag {d}
           </button>

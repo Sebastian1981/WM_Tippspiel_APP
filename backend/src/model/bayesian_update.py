@@ -7,9 +7,9 @@ from pathlib import Path
 
 DATA_DIR = Path(__file__).parent.parent / "data"
 
-# α-Gewichtung: WM-Form vs. historischer Elo-Prior
-ALPHA_TABLE = {0: 0.0, 1: 0.40, 2: 0.65}
-ALPHA_DEFAULT = 0.85  # ab 3 Spielen
+# α-Gewichtung: WM-Form vs. historischer Elo-Prior (konservativ)
+ALPHA_TABLE = {0: 0.0, 1: 0.20, 2: 0.40}
+ALPHA_DEFAULT = 0.60  # ab 3 Spielen
 
 
 def load_wm_results() -> list[dict]:
