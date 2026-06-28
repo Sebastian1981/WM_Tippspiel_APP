@@ -90,5 +90,23 @@
     {"date": "2026-06-28T01:30", "team_a": "Kolumbien",      "team_b": "Portugal",       "group": "K"},
     {"date": "2026-06-28T04:00", "team_a": "Algerien",       "team_b": "Österreich",     "group": "J"},
     {"date": "2026-06-28T04:00", "team_a": "Jordanien",      "team_b": "Argentinien",    "group": "J"}
+  ],
+  "round_of_16": [
+    {"date": "2026-06-28T21:00", "team_a": "Südafrika",      "team_b": "Kanada"},
+    {"date": "2026-06-29T19:00", "team_a": "Brasilien",      "team_b": "Japan"},
+    {"date": "2026-06-29T22:30", "team_a": "Deutschland",    "team_b": "Paraguay"},
+    {"date": "2026-06-30T03:00", "team_a": "Niederlande",    "team_b": "Marokko"},
+    {"date": "2026-06-30T19:00", "team_a": "Elfenbeinküste", "team_b": "Norwegen"},
+    {"date": "2026-06-30T23:00", "team_a": "Frankreich",     "team_b": "Schweden"},
+    {"date": "2026-07-01T03:00", "team_a": "Mexiko",         "team_b": "Ecuador"},
+    {"date": "2026-07-01T18:00", "team_a": "England",        "team_b": "DR Kongo"},
+    {"date": "2026-07-01T22:00", "team_a": "Belgien",        "team_b": "Senegal"},
+    {"date": "2026-07-02T02:00", "team_a": "USA",            "team_b": "Bosnien"},
+    {"date": "2026-07-02T21:00", "team_a": "Spanien",        "team_b": "Österreich"},
+    {"date": "2026-07-03T01:00", "team_a": "Portugal",       "team_b": "Kroatien"},
+    {"date": "2026-07-03T05:00", "team_a": "Schweiz",        "team_b": "Algerien"},
+    {"date": "2026-07-03T20:00", "team_a": "Australien",     "team_b": "Ägypten"},
+    {"date": "2026-07-04T00:00", "team_a": "Argentinien",    "team_b": "Kap Verde"},
+    {"date": "2026-07-04T03:30", "team_a": "Kolumbien",      "team_b": "Ghana"}
   ]
 }

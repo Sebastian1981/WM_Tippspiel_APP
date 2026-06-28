@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import { getMatchdayTips } from '../api'
+import { getMatchdayTips, getKORoundTips } from '../api'
 
 export default function MatchdayTips() {
   const [day, setDay] = useState(1)
@@ -7,11 +7,17 @@ export default function MatchdayTips() {
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState(null)
 
+  const isKO = day === 'r16'
+
   const load = async (d) => {
     setLoading(true)
     setError(null)
     try {
-      setData(await getMatchdayTips(d))
+      if (d === 'r16') {
+        setData(await getKORoundTips('r16'))
+      } else {
+        setData(await getMatchdayTips(d))
+      }
     } catch {
       setError('Backend nicht erreichbar.')
     } finally {
@@ -32,13 +38,16 @@ export default function MatchdayTips() {
             Spieltag {d}
           </button>
         ))}
+        <button className={day === 'r16' ? 'active' : ''} onClick={() => setDay('r16')}>
+          16tel-Finale
+        </button>
       </div>
 
       {loading && <div className="loading">Berechne…</div>}
       {error && <div className="error">{error}</div>}
 
       {data && data.tips.length === 0 && (
-        <div className="empty">Noch keine Spiele für Spieltag {day} eingetragen.</div>
+        <div className="empty">Noch keine Spiele eingetragen.</div>
       )}
 
       {data && data.tips.map((tip, i) => (
@@ -47,7 +56,7 @@ export default function MatchdayTips() {
             <span className="team">{tip.team_a}</span>
             <span className="tip-badge">{tip.optimal_tip}</span>
             <span className="team">{tip.team_b}</span>
-            <span className="group-badge">Gruppe {tip.group}</span>
+            {!isKO && tip.group && <span className="group-badge">Gruppe {tip.group}</span>}
           </div>
           <div className="match-probs">
             <span>{tip.team_a}: {pct(tip.probabilities.team_a_win)}</span>

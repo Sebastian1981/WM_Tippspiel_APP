@@ -213,6 +213,54 @@ def matchday_tips(day: int):
     return {"matchday": day, "tips": tips}
 
 
+VALID_KO_ROUNDS = {
+    "r16": "round_of_16",
+}
+
+@app.get("/api/ko/{round_key}")
+def ko_round_tips(round_key: str):
+    if round_key not in VALID_KO_ROUNDS:
+        raise HTTPException(status_code=400, detail=f"Unbekannte KO-Runde '{round_key}'. Gültig: {list(VALID_KO_ROUNDS.keys())}")
+
+    schedule = load_schedule()
+    key = VALID_KO_ROUNDS[round_key]
+    matches = schedule.get(key, [])
+
+    if not matches:
+        return {"round": round_key, "tips": [], "message": "Noch keine Spiele eingetragen."}
+
+    elo_ratings = load_elo_ratings()
+    wm_results = load_wm_results()
+    tips = []
+
+    for match in matches:
+        team_a = match["team_a"]
+        team_b = match["team_b"]
+
+        elo_a = get_effective_elo(team_a, elo_ratings[team_a], wm_results)
+        elo_b = get_effective_elo(team_b, elo_ratings[team_b], wm_results)
+        lambda_a, lambda_b = compute_lambdas(elo_a, elo_b)
+        dist = score_distribution(lambda_a, lambda_b)
+        dist = adjust_for_ko(dist, elo_a, elo_b)
+        outcomes = outcome_probabilities(dist)
+        tip = find_optimal_tip(dist)
+
+        tips.append({
+            "date": match["date"],
+            "team_a": team_a,
+            "team_b": team_b,
+            "optimal_tip": tip["optimal_tip"],
+            "expected_points": tip["expected_points"],
+            "probabilities": {
+                "team_a_win": round(outcomes["team_a_win"], 3),
+                "draw": round(outcomes["draw"], 3),
+                "team_b_win": round(outcomes["team_b_win"], 3),
+            },
+        })
+
+    return {"round": round_key, "tips": tips}
+
+
 @app.post("/api/results")
 def add_result(result: MatchResult):
     results = load_wm_results()

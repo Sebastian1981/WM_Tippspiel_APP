@@ -190,5 +190,389 @@
     "score_b": 3,
     "match_date": "",
     "group": ""
+  },
+  {
+    "team_a": "Tschechien",
+    "team_b": "Südafrika",
+    "score_a": 1,
+    "score_b": 1,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Schweiz",
+    "team_b": "Bosnien",
+    "score_a": 4,
+    "score_b": 1,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Kanada",
+    "team_b": "Katar",
+    "score_a": 6,
+    "score_b": 0,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Mexiko",
+    "team_b": "Südkorea",
+    "score_a": 1,
+    "score_b": 0,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "USA",
+    "team_b": "Australien",
+    "score_a": 2,
+    "score_b": 0,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Schottland",
+    "team_b": "Marokko",
+    "score_a": 0,
+    "score_b": 1,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Brasilien",
+    "team_b": "Haiti",
+    "score_a": 3,
+    "score_b": 0,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Türkei",
+    "team_b": "Paraguay",
+    "score_a": 0,
+    "score_b": 1,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Niederlande",
+    "team_b": "Schweden",
+    "score_a": 5,
+    "score_b": 1,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Deutschland",
+    "team_b": "Elfenbeinküste",
+    "score_a": 2,
+    "score_b": 1,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Ecuador",
+    "team_b": "Curaçao",
+    "score_a": 0,
+    "score_b": 0,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Tunesien",
+    "team_b": "Japan",
+    "score_a": 0,
+    "score_b": 4,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Spanien",
+    "team_b": "Saudi-Arabien",
+    "score_a": 4,
+    "score_b": 0,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Belgien",
+    "team_b": "Iran",
+    "score_a": 0,
+    "score_b": 0,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Uruguay",
+    "team_b": "Kap Verde",
+    "score_a": 2,
+    "score_b": 2,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Neuseeland",
+    "team_b": "Ägypten",
+    "score_a": 1,
+    "score_b": 3,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Argentinien",
+    "team_b": "Österreich",
+    "score_a": 2,
+    "score_b": 0,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Frankreich",
+    "team_b": "Irak",
+    "score_a": 3,
+    "score_b": 0,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Norwegen",
+    "team_b": "Senegal",
+    "score_a": 3,
+    "score_b": 2,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Jordanien",
+    "team_b": "Algerien",
+    "score_a": 1,
+    "score_b": 2,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Portugal",
+    "team_b": "Usbekistan",
+    "score_a": 5,
+    "score_b": 0,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "England",
+    "team_b": "Ghana",
+    "score_a": 0,
+    "score_b": 0,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Panama",
+    "team_b": "Kroatien",
+    "score_a": 0,
+    "score_b": 1,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Kolumbien",
+    "team_b": "DR Kongo",
+    "score_a": 1,
+    "score_b": 0,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Bosnien",
+    "team_b": "Katar",
+    "score_a": 3,
+    "score_b": 1,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Schweiz",
+    "team_b": "Kanada",
+    "score_a": 2,
+    "score_b": 1,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Marokko",
+    "team_b": "Haiti",
+    "score_a": 4,
+    "score_b": 2,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Schottland",
+    "team_b": "Brasilien",
+    "score_a": 0,
+    "score_b": 3,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Südafrika",
+    "team_b": "Südkorea",
+    "score_a": 1,
+    "score_b": 0,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Tschechien",
+    "team_b": "Mexiko",
+    "score_a": 0,
+    "score_b": 3,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Curaçao",
+    "team_b": "Elfenbeinküste",
+    "score_a": 0,
+    "score_b": 2,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Ecuador",
+    "team_b": "Deutschland",
+    "score_a": 2,
+    "score_b": 1,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Japan",
+    "team_b": "Schweden",
+    "score_a": 1,
+    "score_b": 1,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Tunesien",
+    "team_b": "Niederlande",
+    "score_a": 1,
+    "score_b": 3,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Paraguay",
+    "team_b": "Australien",
+    "score_a": 0,
+    "score_b": 0,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Türkei",
+    "team_b": "USA",
+    "score_a": 3,
+    "score_b": 2,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Norwegen",
+    "team_b": "Frankreich",
+    "score_a": 1,
+    "score_b": 4,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Senegal",
+    "team_b": "Irak",
+    "score_a": 5,
+    "score_b": 0,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Uruguay",
+    "team_b": "Spanien",
+    "score_a": 0,
+    "score_b": 1,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Kap Verde",
+    "team_b": "Saudi-Arabien",
+    "score_a": 0,
+    "score_b": 0,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Neuseeland",
+    "team_b": "Belgien",
+    "score_a": 1,
+    "score_b": 5,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Ägypten",
+    "team_b": "Iran",
+    "score_a": 1,
+    "score_b": 1,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Kroatien",
+    "team_b": "Ghana",
+    "score_a": 2,
+    "score_b": 1,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Panama",
+    "team_b": "England",
+    "score_a": 0,
+    "score_b": 2,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "DR Kongo",
+    "team_b": "Usbekistan",
+    "score_a": 3,
+    "score_b": 1,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Kolumbien",
+    "team_b": "Portugal",
+    "score_a": 0,
+    "score_b": 0,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Algerien",
+    "team_b": "Österreich",
+    "score_a": 3,
+    "score_b": 3,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Jordanien",
+    "team_b": "Argentinien",
+    "score_a": 1,
+    "score_b": 3,
+    "match_date": "",
+    "group": ""
   }
 ]

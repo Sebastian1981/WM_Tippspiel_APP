@@ -11,6 +11,9 @@ export const getMatchdayTips = (day) =>
 export const getSpecialQuestions = () =>
   API.get('/api/special-questions').then(r => r.data)
 
+export const getKORoundTips = (round) =>
+  API.get(`/api/ko/${round}`).then(r => r.data)
+
 export const addResult = (result) =>
   API.post('/api/results', result).then(r => r.data)
 
