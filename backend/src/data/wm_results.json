@@ -574,5 +574,133 @@
     "score_b": 3,
     "match_date": "",
     "group": ""
+  },
+  {
+    "team_a": "Südafrika",
+    "team_b": "Kanada",
+    "score_a": 0,
+    "score_b": 1,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Brasilien",
+    "team_b": "Japan",
+    "score_a": 2,
+    "score_b": 1,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Deutschland",
+    "team_b": "Paraguay",
+    "score_a": 4,
+    "score_b": 5,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Niederlande",
+    "team_b": "Marokko",
+    "score_a": 3,
+    "score_b": 4,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Elfenbeinküste",
+    "team_b": "Norwegen",
+    "score_a": 1,
+    "score_b": 2,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Frankreich",
+    "team_b": "Schweden",
+    "score_a": 3,
+    "score_b": 0,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Mexiko",
+    "team_b": "Ecuador",
+    "score_a": 2,
+    "score_b": 0,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "England",
+    "team_b": "DR Kongo",
+    "score_a": 2,
+    "score_b": 1,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Belgien",
+    "team_b": "Senegal",
+    "score_a": 3,
+    "score_b": 2,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "USA",
+    "team_b": "Bosnien",
+    "score_a": 2,
+    "score_b": 0,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Spanien",
+    "team_b": "Österreich",
+    "score_a": 3,
+    "score_b": 0,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Portugal",
+    "team_b": "Kroatien",
+    "score_a": 2,
+    "score_b": 1,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Schweiz",
+    "team_b": "Algerien",
+    "score_a": 2,
+    "score_b": 0,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Australien",
+    "team_b": "Ägypten",
+    "score_a": 3,
+    "score_b": 5,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Argentinien",
+    "team_b": "Kap Verde",
+    "score_a": 3,
+    "score_b": 2,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Kolumbien",
+    "team_b": "Ghana",
+    "score_a": 1,
+    "score_b": 0,
+    "match_date": "",
+    "group": ""
   }
 ]

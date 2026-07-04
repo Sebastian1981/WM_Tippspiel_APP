@@ -91,7 +91,7 @@
     {"date": "2026-06-28T04:00", "team_a": "Algerien",       "team_b": "Österreich",     "group": "J"},
     {"date": "2026-06-28T04:00", "team_a": "Jordanien",      "team_b": "Argentinien",    "group": "J"}
   ],
-  "round_of_16": [
+  "sechzehntelfinale": [
     {"date": "2026-06-28T21:00", "team_a": "Südafrika",      "team_b": "Kanada"},
     {"date": "2026-06-29T19:00", "team_a": "Brasilien",      "team_b": "Japan"},
     {"date": "2026-06-29T22:30", "team_a": "Deutschland",    "team_b": "Paraguay"},
@@ -107,6 +107,14 @@
     {"date": "2026-07-03T05:00", "team_a": "Schweiz",        "team_b": "Algerien"},
     {"date": "2026-07-03T20:00", "team_a": "Australien",     "team_b": "Ägypten"},
     {"date": "2026-07-04T00:00", "team_a": "Argentinien",    "team_b": "Kap Verde"},
-    {"date": "2026-07-04T03:30", "team_a": "Kolumbien",      "team_b": "Ghana"}
-  ]
+    {"date": "2026-07-04T03:30", "team_a": "Kolumbien",      "team_b": "Ghana"}  ],
+  "achtelfinale": [
+    {"date": "2026-07-04T19:00", "team_a": "Kanada",        "team_b": "Marokko"},
+    {"date": "2026-07-04T23:00", "team_a": "Paraguay",      "team_b": "Frankreich"},
+    {"date": "2026-07-05T22:00", "team_a": "Brasilien",     "team_b": "Norwegen"},
+    {"date": "2026-07-06T02:00", "team_a": "Mexiko",        "team_b": "England"},
+    {"date": "2026-07-06T21:00", "team_a": "Portugal",      "team_b": "Spanien"},
+    {"date": "2026-07-07T02:00", "team_a": "USA",           "team_b": "Belgien"},
+    {"date": "2026-07-07T18:00", "team_a": "Argentinien",   "team_b": "\u00c4gypten"},
+    {"date": "2026-07-07T22:00", "team_a": "Schweiz",       "team_b": "Kolumbien"}  ]
 }

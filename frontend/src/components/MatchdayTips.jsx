@@ -7,14 +7,14 @@ export default function MatchdayTips() {
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState(null)
 
-  const isKO = day === 'r16'
+  const isKO = day === 'r32' || day === 'af'
 
   const load = async (d) => {
     setLoading(true)
     setError(null)
     try {
-      if (d === 'r16') {
-        setData(await getKORoundTips('r16'))
+      if (d === 'r32' || d === 'af') {
+        setData(await getKORoundTips(d))
       } else {
         setData(await getMatchdayTips(d))
       }
@@ -38,8 +38,11 @@ export default function MatchdayTips() {
             Spieltag {d}
           </button>
         ))}
-        <button className={day === 'r16' ? 'active' : ''} onClick={() => setDay('r16')}>
-          16tel-Finale
+        <button className={day === 'r32' ? 'active' : ''} onClick={() => setDay('r32')}>
+          Sechzehntelfinale
+        </button>
+        <button className={day === 'af' ? 'active' : ''} onClick={() => setDay('af')}>
+          Achtelfinale
         </button>
       </div>
 
