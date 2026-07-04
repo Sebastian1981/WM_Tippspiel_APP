@@ -99,6 +99,50 @@ The **Policy Engine** enforces guardrails: the LLM may only suggest minor adjust
 
 ---
 
+## Mathematical & Statistical Background
+
+### Why a Poisson Distribution?
+
+Goals in a football match are **rare, mutually independent events** occurring within a fixed time window (90 minutes) — exactly the scenario the Poisson distribution models:
+
+$$P(\text{Team scores } k \text{ goals}) = \frac{\lambda^k \cdot e^{-\lambda}}{k!}$$
+
+Because the goals of both teams are assumed to be independent, the probability of any specific scoreline $(i, j)$ is:
+
+$$P(i:j) = P_\text{Poisson}(i \mid \lambda_A) \cdot P_\text{Poisson}(j \mid \lambda_B)$$
+
+This **double Poisson model** has been the industry standard for football forecasting since Dixon & Coles (1997).
+
+### Origin of the Model Parameters
+
+**`BASE_GOALS = 1.35`** — an empirical constant derived from international tournament statistics. World Cup matches average ~2.5–2.7 goals per game, i.e. ~1.35 per team. This figure has been remarkably stable across decades.
+
+**`ELO_SCALE = 400`** — taken directly from the original **Elo rating system** (developed by Arpad Elo for chess). The win-probability formula is:
+
+$$P(A \text{ wins}) = \frac{1}{1 + 10^{(\text{Elo}_B - \text{Elo}_A)/400}}$$
+
+A 400-point Elo gap gives the stronger team ~91 % win probability. The factor 400 is a historical convention adopted by FIFA, UEFA, and virtually all sports rating systems. In this model it is also applied to goal expectations: a team with a 400-point Elo advantage is expected to score **1 additional goal** per game.
+
+### Bayesian Updating
+
+The model blends historical knowledge (Elo prior) with live World Cup results:
+
+$$\text{Effective strength} = (1 - \alpha) \cdot \underbrace{\text{Elo}_\text{historical}}_{\text{prior}} + \alpha \cdot \underbrace{\text{WC form}}_{\text{new signal}}$$
+
+$\alpha$ grows with the number of World Cup matches played (0 → 0 games, 0.2 → 1 game, …). This is the core Bayesian principle: **prior knowledge is updated with new observations, and more data shifts the prior further.**
+
+### Expected-Points Optimiser
+
+The optimal tip is found by exhaustive enumeration over all 36 candidate scorelines (0:0 – 5:5):
+
+$$E[\text{pts} \mid \text{tip} = t] = \sum_{\text{all scorelines } s} P(s) \cdot f(t, s)$$
+
+$$t^* = \arg\max_{t \in \{0..5\}^2} E[\text{pts} \mid \text{tip} = t]$$
+
+Because the scoring function $f$ is **non-linear** (0 / 2 / 3 / 4 points), $t^*$ frequently differs from the single most probable scoreline.
+
+---
+
 ## Architecture
 
 ### MVP Data Flow
