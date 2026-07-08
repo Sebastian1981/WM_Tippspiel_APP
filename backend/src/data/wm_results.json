@@ -702,5 +702,69 @@
     "score_b": 0,
     "match_date": "",
     "group": ""
+  },
+  {
+    "team_a": "Kanada",
+    "team_b": "Marokko",
+    "score_a": 1,
+    "score_b": 2,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Paraguay",
+    "team_b": "Frankreich",
+    "score_a": 0,
+    "score_b": 1,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Brasilien",
+    "team_b": "Norwegen",
+    "score_a": 2,
+    "score_b": 1,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Mexiko",
+    "team_b": "England",
+    "score_a": 2,
+    "score_b": 1,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Portugal",
+    "team_b": "Spanien",
+    "score_a": 1,
+    "score_b": 2,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "USA",
+    "team_b": "Belgien",
+    "score_a": 1,
+    "score_b": 2,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Argentinien",
+    "team_b": "Ägypten",
+    "score_a": 1,
+    "score_b": 0,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "Schweiz",
+    "team_b": "Kolumbien",
+    "score_a": 1,
+    "score_b": 2,
+    "match_date": "",
+    "group": ""
   }
 ]

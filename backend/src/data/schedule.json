@@ -116,5 +116,12 @@
     {"date": "2026-07-06T21:00", "team_a": "Portugal",      "team_b": "Spanien"},
     {"date": "2026-07-07T02:00", "team_a": "USA",           "team_b": "Belgien"},
     {"date": "2026-07-07T18:00", "team_a": "Argentinien",   "team_b": "\u00c4gypten"},
-    {"date": "2026-07-07T22:00", "team_a": "Schweiz",       "team_b": "Kolumbien"}  ]
+    {"date": "2026-07-07T22:00", "team_a": "Schweiz",       "team_b": "Kolumbien"}
+  ],
+  "viertelfinale": [
+    {"date": "2026-07-09T22:00", "team_a": "Frankreich",    "team_b": "Marokko"},
+    {"date": "2026-07-10T21:00", "team_a": "Spanien",       "team_b": "Belgien"},
+    {"date": "2026-07-11T23:00", "team_a": "Norwegen",      "team_b": "England"},
+    {"date": "2026-07-12T03:00", "team_a": "Argentinien",   "team_b": "Schweiz"}
+  ]
 }

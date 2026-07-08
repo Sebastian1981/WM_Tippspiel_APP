@@ -216,6 +216,7 @@ def matchday_tips(day: int):
 VALID_KO_ROUNDS = {
     "r32": "sechzehntelfinale",
     "af": "achtelfinale",
+    "vf": "viertelfinale",
 }
 
 @app.get("/api/ko/{round_key}")
