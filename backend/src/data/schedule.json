@@ -123,5 +123,9 @@
     {"date": "2026-07-10T21:00", "team_a": "Spanien",       "team_b": "Belgien"},
     {"date": "2026-07-11T23:00", "team_a": "Norwegen",      "team_b": "England"},
     {"date": "2026-07-12T03:00", "team_a": "Argentinien",   "team_b": "Schweiz"}
+  ],
+  "halbfinale": [
+    {"date": "2026-07-14T21:00", "team_a": "Frankreich",    "team_b": "Spanien"},
+    {"date": "2026-07-15T21:00", "team_a": "England",       "team_b": "Argentinien"}
   ]
 }

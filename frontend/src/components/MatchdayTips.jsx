@@ -7,13 +7,13 @@ export default function MatchdayTips() {
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState(null)
 
-  const isKO = day === 'r32' || day === 'af' || day === 'vf'
+  const isKO = day === 'r32' || day === 'af' || day === 'vf' || day === 'hf'
 
   const load = async (d) => {
     setLoading(true)
     setError(null)
     try {
-      if (d === 'r32' || d === 'af' || d === 'vf') {
+      if (d === 'r32' || d === 'af' || d === 'vf' || d === 'hf') {
         setData(await getKORoundTips(d))
       } else {
         setData(await getMatchdayTips(d))
@@ -46,6 +46,9 @@ export default function MatchdayTips() {
         </button>
         <button className={day === 'vf' ? 'active' : ''} onClick={() => setDay('vf')}>
           Viertelfinale
+        </button>
+        <button className={day === 'hf' ? 'active' : ''} onClick={() => setDay('hf')}>
+          Halbfinale
         </button>
       </div>
 

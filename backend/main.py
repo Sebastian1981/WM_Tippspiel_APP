@@ -217,6 +217,7 @@ VALID_KO_ROUNDS = {
     "r32": "sechzehntelfinale",
     "af": "achtelfinale",
     "vf": "viertelfinale",
+    "hf": "halbfinale",
 }
 
 @app.get("/api/ko/{round_key}")
