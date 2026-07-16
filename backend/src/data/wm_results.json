@@ -798,5 +798,21 @@
     "score_b": 1,
     "match_date": "",
     "group": ""
+  },
+  {
+    "team_a": "Frankreich",
+    "team_b": "Spanien",
+    "score_a": 0,
+    "score_b": 2,
+    "match_date": "",
+    "group": ""
+  },
+  {
+    "team_a": "England",
+    "team_b": "Argentinien",
+    "score_a": 1,
+    "score_b": 2,
+    "match_date": "",
+    "group": ""
   }
 ]

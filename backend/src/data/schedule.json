@@ -127,5 +127,11 @@
   "halbfinale": [
     {"date": "2026-07-14T21:00", "team_a": "Frankreich",    "team_b": "Spanien"},
     {"date": "2026-07-15T21:00", "team_a": "England",       "team_b": "Argentinien"}
+  ],
+  "spiel_um_platz_3": [
+    {"date": "2026-07-18T23:00", "team_a": "Frankreich",    "team_b": "England"}
+  ],
+  "finale": [
+    {"date": "2026-07-19T21:00", "team_a": "Spanien",       "team_b": "Argentinien"}
   ]
 }
